@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [ccl-libs/expr](https://github.com/ccl-libs/expr). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # expr
 
 A lightweight, header-only utility for unevaluated C++11 expressions.
